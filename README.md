@@ -313,37 +313,11 @@ This tool measures the mean density within masked regions of particle-averaged c
 
 **Example:** Trimer density = 100, Antibody density = 60
 
-**Correct interpretation:**
-- 60% of particles in the dataset had antibody bound
-- 40% of particles had no antibody (or very flexible antibody)
-- In the averaged structure, the antibody appears with 60% of the "strength" of the trimer
+**Interpretation:**
 
-**INCORRECT interpretation:**
-- ❌ "1.8 of 3 binding sites are occupied"
-- ❌ "Each particle has 60% antibody"
+The density ratio directly reflects the **fraction of particles** with each component.
 
-**Why the correct interpretation?**
-
-Because we use `mean_nonzero`, the density is normalized by the number of non-zero voxels within each mask. The mask size is determined by the structure itself, not by occupancy. Therefore:
-
-- The trimer mask encompasses the trimer volume
-- The antibody mask encompasses the antibody volume
-- Different mask sizes are accounted for by the mean_nonzero normalization
-- The ratio directly reflects the **fraction of particles** with each component present
-
-### Ambiguity: Occupancy vs. Flexibility
-
-**Important caveat:** A 60% density ratio could mean:
-
-1. **Partial occupancy:** 60% of particles have rigidly-bound antibody, 40% have none
-2. **Full occupancy with flexibility:** 100% of particles have antibody, but it's very flexible/mobile
-
-**Distinguishing between these requires:**
-- 3D classification (gold standard)
-- Local resolution analysis
-- Focused refinement
-- Crosslinking experiments
-- Biochemical validation
+**Example:** If antibody density / trimer density = 0.60, this indicates that 60% of particles in the dataset had antibody bound, while 40% did not.
 
 ### Limitations
 
@@ -448,7 +422,6 @@ This tool uses the EMAN2 software package:
   - Core density measurement functionality
   - HDF/MRC format support
   - Lowpass, FSC, and phase randomization filtering
-  - RMS calculation option
   - Comprehensive documentation and testing
 
 - **v0.1 (October 2021)**: Initial development version
