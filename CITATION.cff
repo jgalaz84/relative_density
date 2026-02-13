@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Relative Density Analyzer for CryoEM/ET"
+abstract: "Tool for measuring density in 3D cryoEM/ET volumes to estimate occupancy through particle-averaged structure analysis"
+authors:
+  - family-names: "Galaz-Montoya"
+    given-names: "Jesus G."
+    email: "jgalaz@gmail.com"
+    orcid: "https://orcid.org/0000-0002-0113-9325"
+repository-code: "https://github.com/jgalaz84/relative_density"
+url: "https://github.com/jgalaz84/relative_density"
+keywords:
+  - cryo-EM
+  - electron tomography
+  - structural biology
+  - density analysis
+  - occupancy
+  - EMAN2
+license: GPL-3.0
+version: "1.0.0"
+date-released: "2025-02-12"

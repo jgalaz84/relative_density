@@ -1,0 +1,39 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2021-2025 Jesus G. Galaz-Montoya
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+---
+
+Full GPL-3.0 License Text:
+https://www.gnu.org/licenses/gpl-3.0.en.html
+
+---
+
+CONTACT
+
+Jesus G. Galaz-Montoya
+Email: jgalaz@gmail.com
+ORCID: https://orcid.org/0000-0002-0113-9325
+GitHub: https://github.com/jgalaz84/relative_density
+
+---
+
+THIRD-PARTY SOFTWARE
+
+This software requires EMAN2, which is distributed under its own license:
+- EMAN2: https://blake.bcm.edu/emanwiki/EMAN2
+- Citation: Tang, G., et al. (2007). J Struct Biol 157(1):38-46.
