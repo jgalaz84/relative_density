@@ -120,11 +120,11 @@ The demo will:
 **Console output excerpt:**
 ```
 Found 3 file(s) to process:
-  - antibody_fab.hdf
-  - glycoprotein_trimer.hdf
-  - partial_occupancy.hdf
+  - vol1_high.hdf
+  - vol2_low.hdf
+  - vol3_gaussian.hdf
 
-Processing: glycoprotein_trimer.hdf
+Processing: vol1_high.hdf
   Mean (positive, non-zero) = 8.702138
   Sigma (positive, non-zero) = 14.313747
 
@@ -141,7 +141,7 @@ Results saved to: test_density_analysis/results_01/hdf_results.txt
 
 **Result file format:**
 ```
-# File: glycoprotein_trimer.hdf
+# File: vol1_high.hdf
 mpnz = 8.702138
 spnz = 14.313747
 ```
@@ -325,30 +325,12 @@ The density ratio directly reflects the **fraction of particles** with each comp
 2. **Resolution-dependent:** Must filter to matched resolution
 3. **Masking-sensitive:** Incorrect masks will bias results
 4. **B-factor effects:** Flexible regions appear low-density regardless of occupancy
-5. **No statistical testing:** Does not provide confidence intervals or p-values
 
 ### Best Practices
 
-**DO:**
-- ✓ Always filter to same resolution (`--lowpassres`)
-- ✓ Use tight, accurate masks
-- ✓ Validate with 3D classification
-- ✓ Report filtering and masking procedures
-- ✓ Use as preliminary/screening tool
-
-**DON'T:**
-- ✗ Compare volumes at different resolutions
-- ✗ Use for publication-quality occupancy without validation
-- ✗ Over-interpret small differences (< 10-20%)
-- ✗ Assume low density = low occupancy (could be flexibility)
-
-### Recommended Validation
-
-For publication-quality results, combine with:
-1. **3D classification** - Separate occupied vs. unoccupied states
-2. **Focused refinement** - Improve local resolution
-3. **Model-based refinement** - Refine occupancy parameters in atomic models
-4. **Biochemical data** - Cross-validate with binding assays
+- Always filter to same resolution (`--lowpassres`)
+- Use tight, accurate masks
+- Report filtering and masking procedures
 
 ---
 
